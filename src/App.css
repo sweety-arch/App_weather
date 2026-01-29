@@ -1,0 +1,112 @@
+
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #eceeef;
+}
+
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #046d5a, #9face6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.app h1 {
+  color: #080808;
+  margin-bottom: 22px;
+  font-weight: 600;
+}
+
+.search-box {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 14px;
+  color: gray;
+}
+
+
+input {
+  width: 240px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background-color: rgb(235, 228, 228);
+}
+
+
+button {
+  margin: 10px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  border: none;
+  background-color: #6f6868;
+  color: #046d5a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease;
+  background-color: black;
+}
+
+button:hover {
+  background: #046d5a;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+
+.card {
+  margin-top: 24px;
+  background:gray;
+  padding: 18px;
+  width: 280px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+.card h2 {
+  margin-bottom: 10px;
+  color: #046d5a;
+}
+
+.card p {
+  margin: 6px 0;
+  font-weight: 500;
+}
+
+
+.error {
+  margin-top: 10px;
+  color: #ff4d4d;
+  font-weight: 600;
+}
+
+
+@media (max-width: 480px) {
+  .search-box {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  input,
+  button {
+    width: 100%;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
